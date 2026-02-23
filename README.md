@@ -2,6 +2,8 @@
 
 Aplicação web para gerenciamento de estoque de produtos, desenvolvida com **React** e **Vite**. Permite visualizar o inventário, cadastrar novos itens, atualizar quantidades e excluir produtos, além de exibir um painel de indicadores com alertas de estoque baixo.
 
+A aplicação foi desenvolvida para o curso de Fullstack Javascript da plataforma OneBitCode, como projeto final do módulo de React.
+
 ---
 
 ## 🖥️ Demonstração
